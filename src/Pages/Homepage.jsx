@@ -1,11 +1,13 @@
-import React from "react";
+import React from 'react'
+import Header from '../Components/Header'
 
-function Homepage() {
+const Homepage = () => {
   return (
     <div>
-      <h1>Homepage</h1>
+        <Header/>
+        Homepage
     </div>
-  );
+  )
 }
 
-export default Homepage;
+export default Homepage

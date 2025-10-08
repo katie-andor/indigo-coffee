@@ -1,0 +1,18 @@
+import React from 'react'
+import './Header.css';
+import logonobackground from "../images/logo-no-background.svg";
+
+const Header = () => {
+  return (
+    <div className='w-full h-[60px] 2xl:h-[5vw] bg-[#560591] flex flex-row flex-nowrap justify-between px-2'>
+        <img src={logonobackground} alt="" className="w-[50px] 2xl:w-[4vw]"/>
+        <div className='flex flex-row items-center text-[18px] sm:text-[25px] 2xl:text-[1.5vw] font-semibold text-white'>
+            <p className='mx-4'>Menu</p>
+            <p className='mx-4'>About</p>
+            <p className='mx-4'>Contact</p>
+        </div>
+    </div>
+  )
+}
+
+export default Header
