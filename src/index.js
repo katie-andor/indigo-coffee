@@ -5,9 +5,11 @@ import './index.css';
 import App from './App';
 import Homepage from './Pages/Homepage.jsx';
 import reportWebVitals from './reportWebVitals';
+import Menu from './Pages/Menu.jsx';
 
 const router = createBrowserRouter([
   {path: "/", element: <Homepage/>},
+  {path: "/menu", element: <Menu/>}
 ])
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
