@@ -1,6 +1,6 @@
 import React from "react";
 import "../index.css";
-import logonobackground from "../images/homepage/logo-no-background.svg";
+import logonobackground from "../images/general/logo-no-background.svg";
 import { Link } from "react-router-dom";
 
 const Header = () => {
@@ -13,7 +13,9 @@ const Header = () => {
         <Link to="/menu">
           <p className="mx-4">Menu</p>
         </Link>
-        <p className="mx-4">About</p>
+        <Link to="/aboutus">
+          <p className="mx-4">About</p>
+        </Link>
         <p className="mx-4">Contact</p>
       </div>
     </div>

@@ -1,0 +1,11 @@
+.hero-holder-homepage{
+    background-image: url('../images/homepage/hero-background.png');
+    background-size: cover;
+    background-position: center center;
+}
+
+.hero-holder-about-us{
+    background-image: url('../images/aboutus//about-us-hero-background.png');
+    background-size: cover;
+    background-position: center center;
+}

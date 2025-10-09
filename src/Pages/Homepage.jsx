@@ -2,11 +2,11 @@ import React from "react";
 import { Link } from "react-router-dom";
 //file imports
 import Header from "../Components/Header";
-import "./Homepage.css";
+import "./Pages.css";
 import "../index.css";
 import homepage_products from "../Data/homepage_products";
 //image imports
-import logo from "../images/homepage/logo.png";
+import logo from "../images/general/logo.png";
 import runningicon from "../images/homepage/running-icon.svg";
 import coffee1 from "../images/homepage/coffee-picture-1.png";
 import coffee2 from "../images/homepage/coffee-picture-2.png";
@@ -36,7 +36,7 @@ const Homepage = () => {
         </div>
         <hr className="w-[200px] color-[#560591] mr-auto ml-auto border-2 border-[#560591]"></hr>
       </div>
-      <div className="hero-holder h-[450px] grid grid-cols-2">
+      <div className="hero-holder-homepage h-[450px] grid grid-cols-2">
         <div className="w-1/3"></div>
         <div className="flex flex-col justify-center items-center gap-2">
           <h3 className="font-semibold text-[30px] text-center text-white">
