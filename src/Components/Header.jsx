@@ -1,6 +1,6 @@
 import React from 'react'
-import './Header.css';
-import logonobackground from "../images/logo-no-background.svg";
+import '../index.css';
+import logonobackground from "../images/homepage/logo-no-background.svg";
 
 const Header = () => {
   return (
