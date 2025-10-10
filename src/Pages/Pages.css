@@ -1,7 +1,13 @@
-.hero-holder-homepage{
+.hero-holder-homepage-large{
     background-image: url('../images/homepage/hero-background.png');
     background-size: cover;
     background-position: center center;
+}
+
+.hero-holder-homepage-small{
+    background-image: url('../images/homepage/hero-background-small.png');
+    background-size: cover;
+    background-position:right;
 }
 
 .hero-holder-about-us{

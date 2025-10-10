@@ -21,6 +21,13 @@ const homepage_products = [
         title: "Espresso",
         calories: "5 cal",
         description: "Bold, concentrated shot of rich espresso with deep flavor and smooth crema on top."
+    },
+    {
+        image: espresso,
+        alt: "Alt image title",
+        title: "Espresso",
+        calories: "5 cal",
+        description: "Bold, concentrated shot of rich espresso with deep flavor and smooth crema on top."
     }
 ]
 

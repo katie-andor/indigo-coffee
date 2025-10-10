@@ -16,56 +16,70 @@ const Homepage = () => {
   return (
     <div>
       <Header />
-      <div className="flex flex-col flex-nowrap justify-evenly h-[600px]">
-        <div className="flex flex-row flex-nowrap justify-center items-center gap-6">
-          <h1 className="font-[Georgia] italic font-bold text-[85px]">
+      <div className="flex flex-col flex-nowrap justify-evenly h-[600px] 2xl:h-[35vw]">
+        <div className="flex flex-row flex-wrap justify-center items-center gap-2 md:gap-6">
+          <h1 className="font-[Georgia] text-center italic font-bold text-[50px] sm:text-[65px] md:text-[75px] 2xl:text-[6.2vw]">
             INDIGO COFFEE CO.
           </h1>
-          <img src={logo} alt="" className="w-[150px] h-[100px]" />
+          <img src={logo} alt="" className="w-[150px] h-[100px] 2xl:w-[10vw] 2xl:h-[6vw]" />
         </div>
-        <div className="flex flex-row flex-nowrap justify-center items-center gap-2">
-          <h2 className="font-semibold text-[45px]">
+        <div className="flex flex-row flex-nowrap justify-center items-center gap-0 sm:gap-2">
+          <h2 className="font-semibold text-center text-[26px] md:text-[45px] 2xl:text-[3vw]">
             For people on the Indi<span className="text-[#425AF6]">go</span>
           </h2>
-          <img src={runningicon} alt="" className="w-[70px]" />
+          <img src={runningicon} alt="" className="w-[50px] md:w-[70px] 2xl:w-[3.2vw]" />
         </div>
-        <div className="flex flex-row flex-nowrap justify-center items-center gap-6">
-          <img src={coffee1} alt="" className="w-[70px]" />
-          <img src={coffee2} alt="" className="w-[70px]" />
-          <img src={coffee3} alt="" className="w-[70px]" />
+        <div className="flex flex-row flex-nowrap justify-center items-center gap-6 2xl:gap-12">
+          <img src={coffee1} alt="" className="w-[70px] 2xl:w-[5vw]" />
+          <img src={coffee2} alt="" className="w-[70px] 2xl:w-[5vw]" />
+          <img src={coffee3} alt="" className="w-[70px] 2xl:w-[5vw]" />
         </div>
-        <hr className="w-[200px] color-[#560591] mr-auto ml-auto border-2 border-[#560591]"></hr>
+        <hr className="w-[200px] 2xl:w-[20%] color-[#560591] mr-auto ml-auto border-2 2xl:border-4 border-[#560591]"></hr>
       </div>
-      <div className="hero-holder-homepage h-[450px] grid grid-cols-2">
+      {/*Hidden hero on smaller screens*/}
+      <div className="hero-holder-homepage-large hidden md:h-[450px] 2xl:h-[27vw] lg:grid grid-cols-2">
         <div className="w-1/3"></div>
         <div className="flex flex-col justify-center items-center gap-2">
-          <h3 className="font-semibold text-[30px] text-center text-white">
+          <h3 className="font-semibold text-[30px] xl:text-[2.3vw] text-center text-white">
             Quick. Efficient. Consistent.
           </h3>
-          <p className="text-[22px] font-light text-white w-[65%]">
+          <p className="text-[22px] xl:text-[1.5vw] font-light text-white lg:w-[72%] xl:w-[65%]">
             At Indigo Coffee Co., we serve quality coffee fast, without
             compromise. Every cup is crafted with care and delivered with
             precision—so you can count on the same great taste, every time.
           </p>
         </div>
       </div>
-      <h2 className="font-bold text-[45px] ml-14 my-10">PRODUCTS</h2>
-      <div className="flex flex-row flex-wrap justify-between mx-14">
+      {/*Hidden hero on larger screens*/}
+      <div className="hero-holder-homepage-small lg:hidden h-[250px]">
+        <div className="h-[75%] flex flex-col flex-nowrap items-center justify-evenly">
+            <h3 className="font-semibold text-[23px] md:text-[30px] text-white">
+                Quick. Efficient. Consistent.
+              </h3>
+              <p className="text-[16px] md:text-[20px] font-light text-white mx-2 sm:mx-12">
+                At Indigo Coffee Co., we serve quality coffee fast, without
+                compromise. Every cup is crafted with care and delivered with
+                precision—so you can count on the same great taste, every time.
+              </p>
+        </div>
+      </div>
+      <h2 className="font-bold text-[45px] 2xl:text-[3.4vw] ml-14 my-10">PRODUCTS</h2>
+      <div className="flex flex-row flex-wrap justify-around mx-4 md:mx-8 lg:mx-18">
         {homepage_products.map((homepage_product, index) => {
           return (
-            <div key={index} className="w-[30%] mx-4">
+            <div key={index} className="w-full sm:w-[45%] md:w-[30%] lg:w-[28%] xl:w-[22%] mx-2 lg:mx-4 mt-10">
               <img
                 src={homepage_product.image}
                 alt={homepage_product.alt}
                 className="w-[80%] mr-auto ml-auto"
               />
-              <h3 className="font-semibold text-[30px]">
+              <h3 className="font-semibold text-[36px] sm:text-[30px] 2xl:text-[2.6vw]">
                 {homepage_product.title}
               </h3>
-              <p className="font-bold italic text-[22px] text-[#425AF6]">
+              <p className="font-bold italic text-[22px] sm:text-[25px] 2xl:text-[1.8vw] text-[#425AF6]">
                 {homepage_product.calories}
               </p>
-              <p className="mt-4 text-[18px] font-light">
+              <p className="mt-2 text-[23px] sm:text-[18px] xl:text-[22px] 2xl:text-[1.3vw] font-light">
                 {homepage_product.description}
               </p>
             </div>
@@ -73,7 +87,7 @@ const Homepage = () => {
         })}
       </div>
       <Link to="/menu">
-        <button onClick={() => window.scrollTo(0, 0)} className="flex justify-center bg-black my-18 font-bold text-[22px] text-white py-2 px-6 rounded-md mr-auto ml-auto">
+        <button onClick={() => window.scrollTo(0, 0)} className="flex justify-center my-12 bg-black font-bold text-[19px] sm:text-[22px] xl:text-[1.6vw] text-white py-2 px-6 rounded-md mr-auto ml-auto">
           View The Full Menu
         </button>
       </Link>
