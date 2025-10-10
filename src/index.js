@@ -8,11 +8,13 @@ import reportWebVitals from './reportWebVitals';
 import Menu from './Pages/Menu.jsx';
 import AboutUs from './Pages/AboutUs.jsx';
 import ErrorPage from './Pages/ErrorPage.jsx';
+import Contact from './Pages/Contact.jsx';
 
 const router = createBrowserRouter([
   {path: "/", element: <Homepage/>},
   {path: "/menu", element: <Menu/>},
   {path: "/aboutus", element: <AboutUs/>},
+  {path: "/contact", element: <Contact/>},
   {path: "*", element: <ErrorPage/>}
 ])
 

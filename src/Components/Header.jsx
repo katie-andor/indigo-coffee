@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 
 const Header = () => {
   return (
-    <div className="w-full h-[60px] 2xl:h-[5vw] bg-[#560591] flex flex-row flex-nowrap justify-between px-2">
+    <div className="w-full h-[60px] 2xl:h-[5vw] bg-[#560591] flex flex-row flex-nowrap justify-between items-center px-2">
       <Link to="/">
         <img src={logonobackground} alt="" className="w-[50px] 2xl:w-[4vw]" />
       </Link>
@@ -16,7 +16,9 @@ const Header = () => {
         <Link to="/aboutus">
           <p className="mx-4">About</p>
         </Link>
-        <p className="mx-4">Contact</p>
+        <Link to="/contact">
+          <p className="mx-4">Contact</p>
+        </Link>
       </div>
     </div>
   );
