@@ -6,42 +6,42 @@ const menu_drinks = [
         alt: "Alt image title",
         title: "Espresso",
         calories: "5 cal",
-        description: "At Indigo Coffee Co., we serve quality coffee fast, without compromise. Every cup is crafted with care and delivered with precision—so you can count on the same great taste, every time."
+        description: "Bold, concentrated shot of rich espresso with deep flavor and smooth crema on top."
     },
     {
         image: espresso,
         alt: "Alt image title",
         title: "Espresso",
         calories: "5 cal",
-        description: "At Indigo Coffee Co., we serve quality coffee fast, without compromise. Every cup is crafted with care and delivered with precision—so you can count on the same great taste, every time."
+        description: "Bold, concentrated shot of rich espresso with deep flavor and smooth crema on top."
     },
     {
         image: espresso,
         alt: "Alt image title",
         title: "Espresso",
         calories: "5 cal",
-        description: "At Indigo Coffee Co., we serve quality coffee fast, without compromise. Every cup is crafted with care and delivered with precision—so you can count on the same great taste, every time."
+        description: "Bold, concentrated shot of rich espresso with deep flavor and smooth crema on top."
     },
     {
         image: espresso,
         alt: "Alt image title",
         title: "Espresso",
         calories: "5 cal",
-        description: "At Indigo Coffee Co., we serve quality coffee fast, without compromise. Every cup is crafted with care and delivered with precision—so you can count on the same great taste, every time."
+        description: "Bold, concentrated shot of rich espresso with deep flavor and smooth crema on top."
     },
     {
         image: espresso,
         alt: "Alt image title",
         title: "Espresso",
         calories: "5 cal",
-        description: "At Indigo Coffee Co., we serve quality coffee fast, without compromise. Every cup is crafted with care and delivered with precision—so you can count on the same great taste, every time."
+        description: "Bold, concentrated shot of rich espresso with deep flavor and smooth crema on top."
     },
     {
         image: espresso,
         alt: "Alt image title",
         title: "Espresso",
         calories: "5 cal",
-        description: "At Indigo Coffee Co., we serve quality coffee fast, without compromise. Every cup is crafted with care and delivered with precision—so you can count on the same great taste, every time."
+        description: "Bold, concentrated shot of rich espresso with deep flavor and smooth crema on top."
     }
 ]
 
