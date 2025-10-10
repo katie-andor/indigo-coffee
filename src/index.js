@@ -7,11 +7,13 @@ import Homepage from './Pages/Homepage.jsx';
 import reportWebVitals from './reportWebVitals';
 import Menu from './Pages/Menu.jsx';
 import AboutUs from './Pages/AboutUs.jsx';
+import ErrorPage from './Pages/ErrorPage.jsx';
 
 const router = createBrowserRouter([
   {path: "/", element: <Homepage/>},
   {path: "/menu", element: <Menu/>},
-  {path: "/aboutus", element: <AboutUs/>}
+  {path: "/aboutus", element: <AboutUs/>},
+  {path: "*", element: <ErrorPage/>}
 ])
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
