@@ -73,7 +73,7 @@ const Homepage = () => {
         })}
       </div>
       <Link to="/menu">
-        <button className="flex justify-center bg-black my-18 font-bold text-[22px] text-white py-2 px-6 rounded-md mr-auto ml-auto">
+        <button onClick={() => window.scrollTo(0, 0)} className="flex justify-center bg-black my-18 font-bold text-[22px] text-white py-2 px-6 rounded-md mr-auto ml-auto">
           View The Full Menu
         </button>
       </Link>
