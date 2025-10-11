@@ -112,7 +112,7 @@ const Homepage = () => {
         <section aria-labelledby="products-heading">
           <h2
             id="products-heading"
-            className="font-bold text-[45px] 2xl:text-[3.4vw] ml-14 my-10"
+            className="font-bold text-[45px] 2xl:text-[3.4vw] ml-6 sm:ml-14 sm:my-10 mb-2 mt-4"
           >
             PRODUCTS
           </h2>
