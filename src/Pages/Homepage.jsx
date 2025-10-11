@@ -114,7 +114,7 @@ const Homepage = () => {
               return (
                 <div
                   key={index}
-                  className="w-full sm:w-[45%] md:w-[30%] lg:w-[28%] xl:w-[22%] mx-2 lg:mx-4 mt-10"
+                  className="w-full sm:w-[45%] md:w-[30%] lg:w-[28%] xl:w-[22%] mx-2 lg:mx-4 mt-10 focus:outline-offset-6"
                   aria-labelledby={`product-title-${index}`}
                   role="article"
                   tabIndex={0}
@@ -144,7 +144,7 @@ const Homepage = () => {
             <Link
               to="/menu"
               onClick={() => window.scrollTo(0, 0)}
-              className="inline-flex items-center justify-center my-12 bg-black font-bold text-[19px] sm:text-[22px] xl:text-[1.6vw] text-white py-2 px-6 rounded-md mr-auto ml-auto"
+              className="inline-flex items-center justify-center my-12 bg-black font-bold text-[19px] sm:text-[22px] xl:text-[1.6vw] text-white py-2 px-6 rounded-md mr-auto ml-auto focus focus:outline focus:outline-4 focus:outline-offset-2 focus:outline-[#560591]"
               role="button"
               aria-label="View the full menu"
             >
