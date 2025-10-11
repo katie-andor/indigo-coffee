@@ -1,8 +1,11 @@
 import React, { useState } from "react";
 import "../index.css";
 import Header from "../Components/Header";
+import useMetaTagHelper from "../Helper/useMetaTagHelper";
 
 const Contact = () => {
+  useMetaTagHelper("Contact", "Get in touch with Indigo Coffee Co. for questions, orders, or feedback. We're here to serve you fast, quality coffee.");
+
   const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",

@@ -4,8 +4,10 @@ import Header from "../Components/Header";
 import menu_drinks from "../Data/menu_drinks";
 import menu_pastries from "../Data/menu_pastries";
 import { Link } from "react-router-dom";
+import useMetaTagHelper from "../Helper/useMetaTagHelper";
 
 const Menu = () => {
+  useMetaTagHelper("Menu", "Explore Indigo Coffee Co's menu of carefully crafted drinks and pastries, made for quality and consistency in every bite and sip.");
 
   const topRef = useRef(null);
 
@@ -24,7 +26,12 @@ const Menu = () => {
           Menu
         </h1>
         <h2 className="font-semibold text-[28px] 2xl:text-[2vw] text-[#560591] text-center">
-          <a href="#drink-section" className="underline" ref={topRef} tabIndex={-1}>
+          <a
+            href="#drink-section"
+            className="underline"
+            ref={topRef}
+            tabIndex={-1}
+          >
             DRINKS
           </a>{" "}
           <span className="text-black">&#8226;</span>{" "}

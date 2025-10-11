@@ -11,8 +11,15 @@ import runningicon from "../images/homepage/running-icon.svg";
 import coffee1 from "../images/homepage/coffee-picture-1.png";
 import coffee2 from "../images/homepage/coffee-picture-2.png";
 import coffee3 from "../images/homepage/coffee-picture-3.png";
+//meta tag helper import
+import useMetaTagHelper from "../Helper/useMetaTagHelper";
 
 const Homepage = () => {
+
+  useMetaTagHelper(
+    "Homepage", "Discover Indigo Coffee Co., where you get premium coffee quickly and consistently. Explore our menu of drinks and treats for people on the go."
+  )
+
   return (
     <div>
       <a
