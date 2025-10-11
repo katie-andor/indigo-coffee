@@ -121,7 +121,7 @@ const Homepage = () => {
               return (
                 <div
                   key={index}
-                  className="product w-full sm:w-[45%] md:w-[30%] lg:w-[28%] xl:w-[22%] mx-2 lg:mx-4 mt-10 focus:outline-offset-6"
+                  className="product w-[43%] sm:w-[45%] md:w-[30%] lg:w-[28%] xl:w-[22%] mx-2 lg:mx-4 mt-10 focus:outline-offset-6"
                   aria-labelledby={`product-title-${index}`}
                   role="article"
                   tabIndex={0}
@@ -133,14 +133,14 @@ const Homepage = () => {
                   />
                   <h3
                     id={`product-title-${index}`}
-                    className="font-semibold text-[36px] sm:text-[30px] 2xl:text-[2.6vw]"
+                    className="font-semibold text-[5.5vw] sm:text-[30px] 2xl:text-[2.6vw]"
                   >
                     {homepage_product.title}
                   </h3>
-                  <p className="font-bold italic text-[22px] sm:text-[25px] 2xl:text-[1.8vw] text-[#2E46E0]">
+                  <p className="font-bold italic text-[5.1vw] sm:text-[25px] 2xl:text-[1.8vw] text-[#2E46E0]">
                     {homepage_product.calories}
                   </p>
-                  <p className="mt-2 text-[23px] sm:text-[18px] xl:text-[22px] 2xl:text-[1.3vw] font-light">
+                  <p className="mt-2 text-[4.1vw] sm:text-[18px] xl:text-[22px] 2xl:text-[1.3vw] font-light">
                     {homepage_product.description}
                   </p>
                 </div>

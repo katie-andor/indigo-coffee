@@ -41,13 +41,13 @@ const Menu = () => {
         </h2>
         <section
           id="drink-section"
-          className="flex flex-row flex-wrap justify-around xl:justify-start mx-4 md:mx-8 lg:mx-18 mt-6"
+          className="flex flex-row flex-wrap justify-around xl:justify-start mx-2 sm:mx-4 md:mx-8 lg:mx-18 mt-6"
         >
           {menu_drinks.map((menu_drink, index) => {
             return (
               <div
                 key={index}
-                className="product w-full sm:w-[45%] md:w-[30%] lg:w-[28%] xl:w-[22%] mx-2 lg:mx-4 mt-10 focus:outline-offset-6"
+                className="product w-[43%] sm:w-[45%] md:w-[30%] lg:w-[28%] xl:w-[22%] mx-2 lg:mx-4 mt-10 focus:outline-offset-6"
                 role="article"
                 tabIndex={0}
               >
@@ -56,13 +56,13 @@ const Menu = () => {
                   alt={menu_drink.alt}
                   className="w-[80%] mr-auto ml-auto"
                 />
-                <h3 className="font-semibold text-[36px] sm:text-[30px] 2xl:text-[2.6vw]">
+                <h3 className="font-semibold text-[5.5vw] sm:text-[30px] 2xl:text-[2.6vw]">
                   {menu_drink.title}
                 </h3>
-                <p className="font-bold italic text-[22px] sm:text-[25px] 2xl:text-[1.8vw] text-[#2E46E0]">
+                <p className="font-bold italic text-[5vw] sm:text-[25px] 2xl:text-[1.8vw] text-[#2E46E0]">
                   {menu_drink.calories}
                 </p>
-                <p className="mt-2 text-[23px] sm:text-[18px] xl:text-[22px] 2xl:text-[1.3vw] font-light">
+                <p className="mt-2 text-[4.1vw] sm:text-[18px] xl:text-[22px] 2xl:text-[1.3vw] font-light">
                   {menu_drink.description}
                 </p>
               </div>
@@ -91,7 +91,7 @@ const Menu = () => {
             return (
               <div
                 key={index}
-                className="product w-full sm:w-[45%] md:w-[30%] lg:w-[28%] xl:w-[22%] mx-2 lg:mx-4 mt-10 focus:outline-offset-6"
+                className="product w-[43%] sm:w-[45%] md:w-[30%] lg:w-[28%] xl:w-[22%] mx-2 lg:mx-4 mt-10 focus:outline-offset-6"
                 role="article"
                 tabIndex={0}
               >
@@ -100,13 +100,13 @@ const Menu = () => {
                   alt={menu_pastry.alt}
                   className="w-[80%] mr-auto ml-auto"
                 />
-                <h3 className="font-semibold text-[36px] sm:text-[30px] 2xl:text-[2.6vw]">
+                <h3 className="font-semibold text-[5.5vw] sm:text-[30px] 2xl:text-[2.6vw]">
                   {menu_pastry.title}
                 </h3>
-                <p className="font-bold italic text-[22px] sm:text-[25px] 2xl:text-[1.8vw] text-[#2E46E0]">
+                <p className="font-bold italic text-[5vw] sm:text-[25px] 2xl:text-[1.8vw] text-[#2E46E0]">
                   {menu_pastry.calories}
                 </p>
-                <p className="mt-2 text-[23px] sm:text-[18px] xl:text-[22px] 2xl:text-[1.3vw] font-light">
+                <p className="mt-2 text-[4.1vw] sm:text-[18px] xl:text-[22px] 2xl:text-[1.3vw] font-light">
                   {menu_pastry.description}
                 </p>
               </div>
