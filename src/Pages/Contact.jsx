@@ -137,7 +137,7 @@ const Contact = () => {
             </div>
             <button
               type="submit"
-              className="mt-6 bg-black font-bold text-[19px] sm:text-[22px] xl:text-[1.6vw] text-white py-2 px-6 rounded-md mr-auto ml-auto focus focus:outline focus:outline-4 focus:outline-offset-2 focus:outline-[#560591]"
+              className="mt-6 bg-black font-bold text-[19px] sm:text-[22px] xl:text-[1.6vw] text-white py-2 px-6 rounded-md mr-auto mb-12 ml-auto focus focus:outline focus:outline-4 focus:outline-offset-2 focus:outline-[#560591]"
             >
               Send
             </button>

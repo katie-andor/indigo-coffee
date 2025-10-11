@@ -109,7 +109,7 @@ const Menu = () => {
         <div className="flex justify-center">
           <Link
             onClick={scrollToTop}
-            className="inline-flex items-center justify-center mt-12 mb-4 bg-black font-bold text-[19px] sm:text-[22px] xl:text-[1.6vw] text-white py-2 px-6 rounded-md mr-auto ml-auto focus focus:outline focus:outline-4 focus:outline-offset-2 focus:outline-[#560591]"
+            className="inline-flex items-center justify-center my-12 bg-black font-bold text-[19px] sm:text-[22px] xl:text-[1.6vw] text-white py-2 px-6 rounded-md mr-auto ml-auto focus focus:outline focus:outline-4 focus:outline-offset-2 focus:outline-[#560591]"
             role="button"
             aria-label="Back to the top"
           >

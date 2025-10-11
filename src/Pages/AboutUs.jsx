@@ -47,7 +47,7 @@ const AboutUs = () => {
             Contact Us
           </Link>
         </h3>
-        <img src={logo} alt="Indigo Coffee Co. logo" className="w-[150px] 2xl:w-[12vw] mr-auto ml-auto" />
+        <img src={logo} alt="Indigo Coffee Co. logo" className="w-[150px] 2xl:w-[12vw] mr-auto ml-auto mb-12" />
       </main>
     </div>
   );
