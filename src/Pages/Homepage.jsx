@@ -52,19 +52,19 @@ const Homepage = () => {
               src={coffee1}
               alt=""
               aria-hidden="true"
-              className="w-[70px] 2xl:w-[5vw]"
+              className="fade-in fade-in-1 w-[70px] 2xl:w-[5vw]"
             />
             <img
               src={coffee2}
               alt=""
               aria-hidden="true"
-              className="w-[70px] 2xl:w-[5vw]"
+              className="fade-in fade-in-2 w-[70px] 2xl:w-[5vw]"
             />
             <img
               src={coffee3}
               alt=""
               aria-hidden="true"
-              className="w-[70px] 2xl:w-[5vw]"
+              className="fade-in fade-in-3 w-[70px] 2xl:w-[5vw]"
             />
           </div>
           <hr className="w-[200px] 2xl:w-[20%] color-[#560591] mr-auto ml-auto border-2 2xl:border-4 border-[#560591]"></hr>
@@ -114,7 +114,7 @@ const Homepage = () => {
               return (
                 <div
                   key={index}
-                  className="w-full sm:w-[45%] md:w-[30%] lg:w-[28%] xl:w-[22%] mx-2 lg:mx-4 mt-10 focus:outline-offset-6"
+                  className="product w-full sm:w-[45%] md:w-[30%] lg:w-[28%] xl:w-[22%] mx-2 lg:mx-4 mt-10 focus:outline-offset-6"
                   aria-labelledby={`product-title-${index}`}
                   role="article"
                   tabIndex={0}
@@ -144,7 +144,7 @@ const Homepage = () => {
             <Link
               to="/menu"
               onClick={() => window.scrollTo(0, 0)}
-              className="inline-flex items-center justify-center my-12 bg-black font-bold text-[19px] sm:text-[22px] xl:text-[1.6vw] text-white py-2 px-6 rounded-md mr-auto ml-auto focus focus:outline focus:outline-4 focus:outline-offset-2 focus:outline-[#560591]"
+              className="inline-flex items-center justify-center my-12 bg-black font-bold text-[19px] sm:text-[22px] xl:text-[1.6vw] text-white py-2 px-6 rounded-md mr-auto ml-auto focus focus:outline focus:outline-4 focus:outline-offset-2 focus:outline-[#560591] hover:bg-[#2E46E0]"
               role="button"
               aria-label="View the full menu"
             >

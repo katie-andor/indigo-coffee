@@ -1,17 +1,49 @@
-.hero-holder-homepage-large{
-    background-image: url('../images/homepage/hero-background.png');
-    background-size: cover;
-    background-position: center center;
+.hero-holder-homepage-large {
+  background-image: url("../images/homepage/hero-background.png");
+  background-size: cover;
+  background-position: center center;
 }
 
-.hero-holder-homepage-small{
-    background-image: url('../images/homepage/hero-background-small.png');
-    background-size: cover;
-    background-position:right;
+.hero-holder-homepage-small {
+  background-image: url("../images/homepage/hero-background-small.png");
+  background-size: cover;
+  background-position: right;
 }
 
-.hero-holder-about-us{
-    background-image: url('../images/aboutus//about-us-hero-background.png');
-    background-size: cover;
-    background-position: center center;
+.hero-holder-about-us {
+  background-image: url("../images/aboutus//about-us-hero-background.png");
+  background-size: cover;
+  background-position: center center;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeIn 0.8s ease forwards;
+}
+
+.fade-in-1 {
+  animation-delay: 0.2s;
+}
+.fade-in-2 {
+  animation-delay: 0.5s;
+}
+
+.fade-in-3 {
+  animation-delay: 0.8s;
+}
+
+.product {
+  transition: transform 0.3s ease-in-out;
+}
+
+.product:hover{
+    transform: scale(1.1);
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }

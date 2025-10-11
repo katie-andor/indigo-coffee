@@ -40,7 +40,7 @@ const Menu = () => {
             return (
               <div
                 key={index}
-                className="w-full sm:w-[45%] md:w-[30%] lg:w-[28%] xl:w-[22%] mx-2 lg:mx-4 mt-10 focus:outline-offset-6"
+                className="product w-full sm:w-[45%] md:w-[30%] lg:w-[28%] xl:w-[22%] mx-2 lg:mx-4 mt-10 focus:outline-offset-6"
                 role="article"
                 tabIndex={0}
               >
@@ -65,7 +65,7 @@ const Menu = () => {
         <div className="flex justify-center">
           <Link
             onClick={scrollToTop}
-            className="inline-flex items-center justify-center mt-12 mb-4 bg-black font-bold text-[19px] sm:text-[22px] xl:text-[1.6vw] text-white py-2 px-6 rounded-md mr-auto ml-auto focus focus:outline focus:outline-4 focus:outline-offset-2 focus:outline-[#560591]"
+            className="inline-flex items-center justify-center mt-12 mb-4 bg-black font-bold text-[19px] sm:text-[22px] xl:text-[1.6vw] text-white py-2 px-6 rounded-md mr-auto ml-auto focus focus:outline focus:outline-4 focus:outline-offset-2 focus:outline-[#560591] hover:bg-[#2E46E0]"
             role="button"
             aria-label="Back to the top"
           >
@@ -84,7 +84,7 @@ const Menu = () => {
             return (
               <div
                 key={index}
-                className="w-full sm:w-[45%] md:w-[30%] lg:w-[28%] xl:w-[22%] mx-2 lg:mx-4 mt-10 focus:outline-offset-6"
+                className="product w-full sm:w-[45%] md:w-[30%] lg:w-[28%] xl:w-[22%] mx-2 lg:mx-4 mt-10 focus:outline-offset-6"
                 role="article"
                 tabIndex={0}
               >
@@ -109,7 +109,7 @@ const Menu = () => {
         <div className="flex justify-center">
           <Link
             onClick={scrollToTop}
-            className="inline-flex items-center justify-center my-12 bg-black font-bold text-[19px] sm:text-[22px] xl:text-[1.6vw] text-white py-2 px-6 rounded-md mr-auto ml-auto focus focus:outline focus:outline-4 focus:outline-offset-2 focus:outline-[#560591]"
+            className="inline-flex items-center justify-center my-12 bg-black font-bold text-[19px] sm:text-[22px] xl:text-[1.6vw] text-white py-2 px-6 rounded-md mr-auto ml-auto focus focus:outline focus:outline-4 focus:outline-offset-2 focus:outline-[#560591] hover:bg-[#2E46E0]"
             role="button"
             aria-label="Back to the top"
           >
