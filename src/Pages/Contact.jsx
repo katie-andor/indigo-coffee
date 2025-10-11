@@ -32,35 +32,64 @@ const Contact = () => {
 
   return (
     <div>
-      <Header />
-      <h1 className="font-[Georgia] italic font-bold text-[65px] 2xl:text-[5vw] text-center mt-8">
-        Contact
-      </h1>
-      <div className="flex flex-col">
+      <header>
+        <Header />
+      </header>
+      <main>
+        <h1 className="font-[Georgia] italic font-bold text-[65px] 2xl:text-[5vw] text-center">
+          Contact
+        </h1>
+        <div className="flex flex-col">
           <form onSubmit={handleSubmit} className="flex flex-col items-center">
-            <div className="flex flex-col flex-wrap justify-evenly w-[90%] sm:w-[70%] lg:w-[50%] xl:w-[60%] xl:h-[25vw] mx-auto bg-[#560591] rounded-md gap-6 font-light text-[16px] sm:text-[20px] xl:text-[1.5vw] px-2 py-4">
-                <div className="flex flex-row flex-wrap w-full sm:justify-between">
-                    <input
-                      type="text"
-                      name="firstName"
-                      placeholder="First Name"
-                      value={formData.firstName}
-                      onChange={handleChange}
-                      required
-                      className="w-full sm:w-[45%] 2xl:w-[48%] mx-2 bg-white rounded-sm pl-2 text-black"
-                    />
-                    <input
-                      type="text"
-                      name="lastName"
-                      placeholder="Last Name"
-                      value={formData.lastName}
-                      onChange={handleChange}
-                      required
-                      className="w-full mt-6 sm:mt-0 sm:w-[45%] 2xl:w-[48%] mx-2 bg-white rounded-sm pl-2 text-black"
-                    />
+            <div className="flex flex-col flex-wrap justify-evenly w-[90%] sm:w-[70%] lg:w-[50%] xl:w-[60%] xl:h-[34vw] mx-auto bg-[#560591] rounded-md gap-6 xl:gap-2 font-light text-[16px] sm:text-[20px] xl:text-[1.5vw] px-2 xl:px-4 py-4 xl:py-0">
+              <div className="flex flex-row flex-wrap w-full sm:justify-between">
+                <div className="flex flex-col flex-nowrap w-full sm:w-[45%] 2xl:w-[48%]">
+                  <label
+                    htmlFor="firstName"
+                    className="mb-1 ml-2 text-white font-semibold"
+                  >
+                    First Name *
+                  </label>
+                  <input
+                    type="text"
+                    id="firstName"
+                    name="firstName"
+                    placeholder="First Name"
+                    value={formData.firstName}
+                    onChange={handleChange}
+                    required
+                    className="mx-2 bg-white rounded-sm pl-2 text-black"
+                  />
                 </div>
+                <div className="flex flex-col flex-nowrap w-full sm:w-[45%] 2xl:w-[48%] mr-4 mt-4 sm:mt-0">
+                  <label
+                    htmlFor="lastName"
+                    className="mb-1 ml-2 text-white font-semibold"
+                  >
+                    Last Name *
+                  </label>
+                  <input
+                    type="text"
+                    id="lastName"
+                    name="lastName"
+                    placeholder="Last Name"
+                    value={formData.lastName}
+                    onChange={handleChange}
+                    required
+                    className="w-full mx-2 bg-white rounded-sm pl-2 text-black"
+                  />
+                </div>
+              </div>
+              <div className="flex flex-col flex-nowrap">
+                <label
+                  htmlFor="email"
+                  className="mb-1 ml-2 text-white font-semibold"
+                >
+                  Email *
+                </label>
                 <input
                   type="email"
+                  id="email"
                   name="email"
                   placeholder="Email"
                   value={formData.email}
@@ -68,15 +97,33 @@ const Contact = () => {
                   required
                   className="mx-2 bg-white rounded-sm pl-2 text-black"
                 />
+              </div>
+              <div className="flex flex-col flex-nowrap">
+                <label
+                  htmlFor="phoneNumber"
+                  className="mb-1 ml-2 text-white font-semibold"
+                >
+                  Phone Number
+                </label>
                 <input
                   type="tel"
+                  id="phoneNumber"
                   name="phoneNumber"
                   placeholder="Phone Number"
                   value={formData.phoneNumber}
                   onChange={handleChange}
                   className="mx-2 bg-white rounded-sm pl-2 text-black"
                 />
+              </div>
+              <div className="flex flex-col flex-nowrap">
+                <label
+                  htmlFor="message"
+                  className="mb-1 ml-2 text-white font-semibold"
+                >
+                  Message *
+                </label>
                 <textarea
+                  id="message"
                   name="message"
                   placeholder="Write your message here."
                   value={formData.message}
@@ -86,10 +133,17 @@ const Contact = () => {
                   rows={4}
                   className="mx-2 bg-white rounded-sm pl-2 text-black"
                 ></textarea>
+              </div>
             </div>
-            <button type="submit" className="mt-6 bg-black font-bold text-[19px] sm:text-[22px] xl:text-[1.6vw] text-white py-2 px-6 rounded-md mr-auto ml-auto">Send</button>
+            <button
+              type="submit"
+              className="mt-6 bg-black font-bold text-[19px] sm:text-[22px] xl:text-[1.6vw] text-white py-2 px-6 rounded-md mr-auto ml-auto"
+            >
+              Send
+            </button>
           </form>
-      </div>
+        </div>
+      </main>
     </div>
   );
 };
