@@ -24,7 +24,7 @@ const Homepage = () => {
     <div>
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-14"
+        className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-18 font-semibold text-[20px] text-white"
       >
         Skip to main content
       </a>
@@ -84,12 +84,10 @@ const Homepage = () => {
           <div className="w-1/3" aria-hidden="true"></div>
           <div className="flex flex-col justify-center items-center gap-2">
             <h3 className="font-semibold text-[30px] xl:text-[2.3vw] text-center text-white">
-              Quick. Efficient. Consistent.
+              Fresh. Sustainable. Crafted.
             </h3>
             <p className="text-[22px] xl:text-[1.5vw] font-light text-white lg:w-[72%] xl:w-[65%]">
-              At Indigo Coffee Co., we serve quality coffee fast, without
-              compromise. Every cup is crafted with care and delivered with
-              precision—so you can count on the same great taste, every time.
+              At Indigo Coffee Co., we roast small batches for freshness and prioritize sustainability. Every cup reflects mindful sourcing and eco-friendly practices—so you can enjoy rich flavor while supporting a greener future.
             </p>
           </div>
         </section>
@@ -100,12 +98,10 @@ const Homepage = () => {
         >
           <div className="h-[75%] flex flex-col flex-nowrap items-center justify-evenly">
             <h3 className="font-semibold text-[23px] md:text-[30px] text-white">
-              Quick. Efficient. Consistent.
+              Fresh. Sustainable. Crafted.
             </h3>
             <p className="text-[16px] md:text-[20px] font-light text-white mx-2 sm:mx-12">
-              At Indigo Coffee Co., we serve quality coffee fast, without
-              compromise. Every cup is crafted with care and delivered with
-              precision—so you can count on the same great taste, every time.
+              At Indigo Coffee Co., we roast small batches for freshness and prioritize sustainability. Every cup reflects mindful sourcing and eco-friendly practices—so you can enjoy rich flavor while supporting a greener future.
             </p>
           </div>
         </section>

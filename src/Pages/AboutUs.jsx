@@ -6,7 +6,10 @@ import { Link } from "react-router-dom";
 import useMetaTagHelper from "../Helper/useMetaTagHelper";
 
 const AboutUs = () => {
-  useMetaTagHelper("About Us", "Learn about Indigo Coffee Co's story, where speed, consistency, and quality coffee come together in every cup.");
+  useMetaTagHelper(
+    "About Us",
+    "Learn about Indigo Coffee Co's story, where speed, consistency, and quality coffee come together in every cup."
+  );
 
   return (
     <div>
@@ -25,27 +28,27 @@ const AboutUs = () => {
           </div>
         </section>
         <h2 className="font-semibold text-[30px] 2xl:text-[2.6vw] text-center my-6 sm:my-12">
-          Quick. Efficient. Consistent.
+          Fresh. Sustainable. Crafted.
         </h2>
         <p className="font-light text-[16px] sm:text-[20px] 2xl:text-[1.5vw] text-center mx-6 sm:mx-20 lg:mx-52 my-6 sm:my-12">
-          At Indigo Coffee Co., we believe great coffee shouldn’t take forever.
-          Our story started with a simple frustration—a long line, a busy
-          morning, and a cold cup of coffee that took far too long to make. That
-          day sparked an idea: what if a coffee shop could serve exceptional
-          coffee fast—without ever cutting corners?
+          At Indigo Coffee Co., we believe great coffee should respect the
+          planet. Our story started with a simple realization—coffee tastes
+          better when it’s responsibly sourced, thoughtfully roasted, and made
+          with care. That moment sparked an idea: what if a coffee shop could
+          deliver exceptional flavor while staying true to sustainability?
           <br />
           <br />
           From that moment, Indigo Coffee Co. was born. We set out to perfect a
-          process that blends speed, consistency, and craftsmanship in every
-          cup. Our baristas are trained not just to move quickly, but to move
-          smartly, turning efficiency into an art form. Each espresso shot is
-          timed to perfection, each pour precise, and each drink delivered
-          before you can check your email twice.
+          process that blends small-batch roasting, consistency, and
+          craftsmanship in every cup. Our team is trained not just to make
+          coffee, but to make it responsibly—turning mindful sourcing into an
+          art form. Each bean is roasted with precision, each batch fresh, and
+          each drink created with purpose.
           <br />
           <br />
-          Whether you’re grabbing your morning fuel or unwinding in the
-          afternoon, Indigo Coffee Co. is where quick meets quality—because your
-          time deserves great coffee, made fast.
+          Whether you’re starting your day or savoring a quiet moment, Indigo
+          Coffee Co. is where flavor meets responsibility—because great coffee
+          should be good for you and the world.
         </p>
         <h3 className="font-light text-[30px] 2xl:text-[2.6vw] text-center mx-4 my-6 sm:my-12">
           Have Questions?{" "}
