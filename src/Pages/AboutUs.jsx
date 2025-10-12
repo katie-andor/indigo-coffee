@@ -1,14 +1,18 @@
 import React from "react";
-import "../index.css";
-import Header from "../Components/Header";
-import logo from "../images/general/logo.png";
 import { Link } from "react-router-dom";
+//css import
+import "../index.css";
+//component import
+import Header from "../Components/Header";
+//image import
+import logo from "../images/general/logo.png";
+//helper import
 import useMetaTagHelper from "../Helper/useMetaTagHelper";
 
 const AboutUs = () => {
   useMetaTagHelper(
     "About Us",
-    "Learn about Indigo Coffee Co's story, where speed, consistency, and quality coffee come together in every cup."
+    "Learn about Indigo Coffee Co’s story, where small-batch roasting, sustainability, and rich flavor come together in every cup."
   );
 
   return (

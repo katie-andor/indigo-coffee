@@ -1,11 +1,18 @@
 import React, { useState } from "react";
+//css import
 import "../index.css";
+//component import
 import Header from "../Components/Header";
+//helper import
 import useMetaTagHelper from "../Helper/useMetaTagHelper";
 
 const Contact = () => {
-  useMetaTagHelper("Contact", "Get in touch with Indigo Coffee Co. for questions, orders, or feedback. We're here to serve you fast, quality coffee.");
+  useMetaTagHelper(
+    "Contact",
+    "Get in touch with Indigo Coffee Co. for questions, orders, or feedback. We're here to serve you quality coffee."
+  );
 
+  //initialize formData
   const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",
@@ -14,6 +21,7 @@ const Contact = () => {
     message: "",
   });
 
+  //get form data
   const handleChange = (e) => {
     setFormData({
       ...formData,
@@ -21,6 +29,7 @@ const Contact = () => {
     });
   };
 
+  //log data in console and clear the fields
   const handleSubmit = (e) => {
     e.preventDefault();
     console.log(formData);

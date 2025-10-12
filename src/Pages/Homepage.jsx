@@ -1,7 +1,8 @@
 import React from "react";
 import { Link } from "react-router-dom";
-//file imports
+//component imports
 import Header from "../Components/Header";
+//css imports
 import "./Pages.css";
 import "../index.css";
 import homepage_products from "../Data/homepage_products";
@@ -11,13 +12,13 @@ import runningicon from "../images/homepage/running-icon.svg";
 import coffee1 from "../images/homepage/coffee-picture-1.png";
 import coffee2 from "../images/homepage/coffee-picture-2.png";
 import coffee3 from "../images/homepage/coffee-picture-3.png";
-//meta tag helper import
+//helper import
 import useMetaTagHelper from "../Helper/useMetaTagHelper";
 
 const Homepage = () => {
 
   useMetaTagHelper(
-    "Homepage", "Discover Indigo Coffee Co., where you get premium coffee quickly and consistently. Explore our menu of drinks and treats for people on the go."
+    "Homepage", "Discover Indigo Coffee Co., where every small-batch roast is fresh and sustainably sourced. Explore our menu of rich, handcrafted drinks and treats made for people who value quality."
   )
 
   return (
@@ -43,15 +44,15 @@ const Homepage = () => {
               className="w-[150px] h-[90px] 2xl:w-[10vw] 2xl:h-[6vw]"
             />
           </div>
-          <div className="flex flex-row flex-nowrap justify-center items-center gap-0 sm:gap-2">
+          <div className="flex flex-col flex-wrap justify-center items-center gap-0 sm:gap-2">
             <h2 className="font-semibold text-center text-[26px] md:text-[45px] 2xl:text-[3vw]">
-              For people on the Indi<span className="text-[#425AF6]">go</span>
+              Sustainable fuel for people <br/> on the Indi<span className="text-[#425AF6]">go</span>
             </h2>
             <img
               src={runningicon}
               alt=""
               aria-hidden="true"
-              className="w-[50px] md:w-[70px] 2xl:w-[3.2vw]"
+              className="w-[50px] md:w-[70px] 2xl:w-[3.9vw] xl:mb-4"
             />
           </div>
           <div className="flex flex-row flex-nowrap justify-center items-center gap-6 2xl:gap-12">

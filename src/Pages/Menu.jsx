@@ -1,13 +1,20 @@
 import React, { useRef } from "react";
+import { Link } from "react-router-dom";
+//css import
 import "../index.css";
+//component import
 import Header from "../Components/Header";
+//data file imports
 import menu_drinks from "../Data/menu_drinks";
 import menu_pastries from "../Data/menu_pastries";
-import { Link } from "react-router-dom";
+//helper import
 import useMetaTagHelper from "../Helper/useMetaTagHelper";
 
 const Menu = () => {
-  useMetaTagHelper("Menu", "Explore Indigo Coffee Co's menu of carefully crafted drinks and pastries, made for quality and consistency in every bite and sip.");
+  useMetaTagHelper(
+    "Menu",
+    "Explore Indigo Coffee Co’s menu of small-batch roasted drinks and pastries, made for sustainability and rich flavor in every bite and sip."
+  );
 
   const topRef = useRef(null);
 
