@@ -44,9 +44,9 @@ const Homepage = () => {
               className="w-[150px] h-[90px] 2xl:w-[10vw] 2xl:h-[6vw]"
             />
           </div>
-          <div className="flex flex-col flex-wrap justify-center items-center gap-0 sm:gap-2">
+          <div className="flex flex-row flex-wrap justify-center items-center gap-0 sm:gap-2">
             <h2 className="font-semibold text-center text-[26px] md:text-[45px] 2xl:text-[3vw]">
-              Sustainable fuel for people <br/> on the Indi<span className="text-[#425AF6]">go</span>
+              Sustainable fuel on the Indi<span className="text-[#425AF6]">go</span>
             </h2>
             <img
               src={runningicon}
